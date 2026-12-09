@@ -116,7 +116,7 @@
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(291, 32);
             this.button2.TabIndex = 7;
-            this.button2.Text = "Обновить";
+            this.button2.Text = "Обновить - Требуется права администратора!";
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
@@ -136,9 +136,9 @@
             this.version_label.Font = new System.Drawing.Font("Segoe UI", 12.25F, System.Drawing.FontStyle.Bold);
             this.version_label.Location = new System.Drawing.Point(170, 82);
             this.version_label.Name = "version_label";
-            this.version_label.Size = new System.Drawing.Size(140, 23);
+            this.version_label.Size = new System.Drawing.Size(105, 23);
             this.version_label.TabIndex = 9;
-            this.version_label.Text = "Версия: 1.1.0.2 ";
+            this.version_label.Text = "Версия: 1.2";
             // 
             // richTextBox1
             // 
@@ -150,7 +150,7 @@
             // 
             // button4
             // 
-            this.button4.Location = new System.Drawing.Point(188, 581);
+            this.button4.Location = new System.Drawing.Point(461, 581);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(287, 32);
             this.button4.TabIndex = 11;
@@ -184,9 +184,9 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(481, 581);
+            this.button1.Location = new System.Drawing.Point(6, 581);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(276, 32);
+            this.button1.Size = new System.Drawing.Size(449, 32);
             this.button1.TabIndex = 16;
             this.button1.Text = "Исходный код данной программы";
             this.button1.UseVisualStyleBackColor = true;

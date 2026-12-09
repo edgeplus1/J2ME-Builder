@@ -103,9 +103,9 @@
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(100, 70);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(83, 26);
+            this.label2.Size = new System.Drawing.Size(65, 26);
             this.label2.TabIndex = 6;
-            this.label2.Text = "Версия 1.1.0.2 \r\n\r\n";
+            this.label2.Text = "Версия 1.2 \r\n\r\n";
             this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // listBox1
@@ -175,7 +175,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(701, 298);
+            this.ClientSize = new System.Drawing.Size(701, 315);
             this.Controls.Add(this.button4);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.button6);
