@@ -1,11 +1,12 @@
-<img width="200" height="200" alt="J2MEBuilder" src="https://github.com/user-attachments/assets/76c9d943-83dc-4835-b716-5b9011059aeb" />
+<img width="200" height="200" alt="icon_j2mebuilder" src="https://github.com/user-attachments/assets/294eb83b-52c5-4e2d-befc-2f2cf034a7ff" />
+
 
 # J2ME Builder
+<br>
+<img width="116" height="41" alt="GET IN ON EDGE+ APP PLATFORMS" src="https://github.com/user-attachments/assets/ab32e0d5-449a-42f7-b845-f23297e83c14" />
 
-> **Релиз исходного кода** | Версия: 1.0.0.0 | Лицензия: MIT  
+> **Релиз исходного кода** | Версия: 1.3.0.0 | Лицензия: MIT  
 > **ВАЖНО:** Требуется строго **Java JDK 1.8.0** (другие версии не поддерживаются)
-> 
-> **ВНИМАНИЕ:** Документация на обновлений с изменением исходного кода
 
 ---
 
