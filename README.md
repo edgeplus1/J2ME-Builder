@@ -5,7 +5,7 @@
 <br>
 <img width="116" height="41" alt="GET IN ON EDGE+ APP PLATFORMS" src="https://github.com/user-attachments/assets/ab32e0d5-449a-42f7-b845-f23297e83c14" />
 
-> **Релиз исходного кода** | Версия: 1.3.0.0 | Лицензия: MIT  
+> **Релиз исходного кода** | Версия: 1.2.0.0 | Лицензия: MIT  
 > **ВАЖНО:** Требуется строго **Java JDK 1.8.0** (другие версии не поддерживаются)
 
 ---
